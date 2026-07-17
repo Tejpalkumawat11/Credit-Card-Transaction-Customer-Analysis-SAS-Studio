@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_preview",
+  "source_file": "importdata.sas",
+  "source_blob_sha": "c27397b06f9ae850ba479287a62d7eb020e7c412",
+  "source_commit": "7f9614485cd74d16715d9742484f76fb826b46b9",
+  "notes": "importdata.sas PROC IMPORTs C_Transation.csv and C_Customer.csv from a hardcoded local path, then previews both with PROC SQL. Rebuilt the two tables inline via DATALINES (same column names/shapes as the repo's CSVs, 10 rows each) since a hosted run has no access to the author's filesystem; the PROC SQL preview logic is unchanged."
+}

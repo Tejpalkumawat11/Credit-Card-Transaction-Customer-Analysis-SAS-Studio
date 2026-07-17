@@ -1,0 +1,5 @@
+                                                    Summary for Gold
+
+  Obs  card_category  total_revenue  total_annual_fees  total_interest_earned
+    1  Gold                 20211.2               1710                   3351
+

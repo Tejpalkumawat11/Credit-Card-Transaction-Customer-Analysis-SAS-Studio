@@ -1,0 +1,8 @@
+                                        Qtr Revenue and Total Transaction Count
+
+Qtr  Total_Revenue  Total_Transaction_Count
+---  -------------  -----------------------
+ Q1        35589.2                    327.0
+ Q2        21720.6                    221.0
+ Q3         6750.5                     83.0
+ Q4        15191.5                    174.0

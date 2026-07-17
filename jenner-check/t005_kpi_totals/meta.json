@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_kpi_totals",
+  "source_file": "Credit Card Transation Project.sas",
+  "source_blob_sha": "f45803b168ef333105084ef52e8873d248ed424e",
+  "source_commit": "7f9614485cd74d16715d9742484f76fb826b46b9",
+  "notes": "Section 12 (\"KPI'S\") of the source: four scalar PROC SQL sums (Revenue, Interest, Transaction Amount, Transaction Count) with no GROUP BY, unchanged from the original. C_Transation rebuilt inline via DATALINES (same columns as the repo's CSV, 8 rows)."
+}
