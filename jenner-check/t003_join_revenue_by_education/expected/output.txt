@@ -1,0 +1,9 @@
+                                                  Revenue by Education
+
+Education_Level       Total_Revenue
+---------------  ------------------
+     Uneducated            24168.61
+      Doctorate             13890.1
+       Graduate  13524.369999999999
+        College              3760.3
+        Unknown             3296.02

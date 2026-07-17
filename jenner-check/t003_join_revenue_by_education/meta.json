@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_join_revenue_by_education",
+  "source_file": "Credit Card Transation Project.sas",
+  "source_blob_sha": "f45803b168ef333105084ef52e8873d248ed424e",
+  "source_commit": "7f9614485cd74d16715d9742484f76fb826b46b9",
+  "notes": "Section 3 (\"Revenue by Education\") of the source: PROC SQL join of C_Transation and C_Customer on Client_Num, grouped by Education_Level, unchanged from the original. Both tables rebuilt inline via DATALINES (same columns as the repo's CSVs, 8 rows each)."
+}

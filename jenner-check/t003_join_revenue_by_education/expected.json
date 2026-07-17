@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-17T11:51:09.987596+00:00",
+  "_captured_run_id": "r_0d64864c4f3b41b9a753eb2781520cbe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA credlib.C_Transation",
+    "NOTE: Processing inline DATALINES (8 lines)",
+    "NOTE: Read 8 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

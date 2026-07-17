@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_qtr_revenue_orderby",
+  "source_file": "Credit Card Transation Project.sas",
+  "source_blob_sha": "f45803b168ef333105084ef52e8873d248ed424e",
+  "source_commit": "7f9614485cd74d16715d9742484f76fb826b46b9",
+  "notes": "Section 1 (\"Qtr Revenue & total transaction Count\") of the source: PROC SQL group-by + order-by on C_Transation, unchanged from the original. C_Transation rebuilt inline via DATALINES (same columns as the repo's CSV, 12 rows spanning all four quarters)."
+}

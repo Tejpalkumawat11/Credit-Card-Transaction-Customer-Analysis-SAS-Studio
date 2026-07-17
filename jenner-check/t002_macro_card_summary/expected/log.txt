@@ -1,0 +1,21 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library CREDLIB assigned path=/tmp/work/r_d47bab5fae5240b7a5d9b24a297979b7/work/d3566d20-d481-492e-9852-6050c7d72279.
+NOTE: Library MACROC assigned path=/tmp/work/r_d47bab5fae5240b7a5d9b24a297979b7/work/d3566d20-d481-492e-9852-6050c7d72279.
+NOTE: DATA credlib.C_Transation
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote credlib.C_Transation (8 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table macroc.Gold_summary created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=macroc.Gold_summary
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables

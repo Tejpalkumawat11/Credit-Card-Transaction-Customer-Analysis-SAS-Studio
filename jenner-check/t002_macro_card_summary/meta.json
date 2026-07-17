@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_card_summary",
+  "source_file": "Credit Card Transation Project.sas",
+  "source_blob_sha": "f45803b168ef333105084ef52e8873d248ed424e",
+  "source_commit": "7f9614485cd74d16715d9742484f76fb826b46b9",
+  "notes": "Exercises the repo's %C_Transaction_Automation macro (build+call unchanged from source) which creates a per-card-tier revenue/fees/interest summary via PROC SQL and prints it. Called here with Card_Category=Gold instead of the source's Blue, to exercise the macro's upcase() parameter match against a different value. C_Transation rebuilt inline via DATALINES (same columns as the repo's CSV, 8 rows)."
+}
